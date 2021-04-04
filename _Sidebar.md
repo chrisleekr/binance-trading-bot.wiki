@@ -3,6 +3,7 @@
 * [[About binance-trading-bot|About]]
 * [[Installing binance-trading-bot|Install]]
 * [[Configure binance-tradiing-bot|Configure]]
+* [[Screenshots|Screenshots]]
 
 ### Options
 * [[Global Settings|Global Settings]]
