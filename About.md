@@ -12,3 +12,14 @@ The bot uses the concept of trailing buy/sell order which allows following the p
   not use the latest MongoDB to support Raspberry Pi 32bit. Used MongoDB version
   is 3.2.20, which is provided by
   [apcheamitru](https://hub.docker.com/r/apcheamitru/arm32v7-mongo).
+
+### Frontend + WebSocket
+
+React.js based frontend communicating via Web Socket:
+
+- List monitoring coins with buy/sell signals/open orders
+- View account balances
+- Manage global/symbol settings
+- Delete caches that are not monitored
+- Link to public URL
+- Support Add to Home Screen
