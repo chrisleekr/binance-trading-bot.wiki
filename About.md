@@ -15,7 +15,7 @@ The bot uses the concept of trailing buy/sell order, which allows following pric
   is 3.2.20, which is provided by
   [apcheamitru](https://hub.docker.com/r/apcheamitru/arm32v7-mongo).
 
-### Frontend + WebSocket
+## Frontend + WebSocket
 
 React.js based frontend communicating via Web Socket:
 
