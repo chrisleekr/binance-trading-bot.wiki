@@ -1,3 +1,5 @@
+# About binance-trading-bot
+
 This is an automated Binance trading bot with single and simple trailing buy/sell strategy.
 
 The bot uses the concept of trailing buy/sell order which allows following the price when it fall or rise.
