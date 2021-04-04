@@ -1,4 +1,4 @@
-# How it works
+# How binance-trading-bot works
 
 ## Buy Signal
 
