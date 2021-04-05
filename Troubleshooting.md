@@ -1,6 +1,4 @@
-# Troubleshooting
-
-## How to get the logs by installing `bunyan` npm package
+# How to get the logs by installing `bunyan` npm package
 
 In case things go the unexpected way, or you are asked by someone to provide logs of your bot in the issues area, kindly install bunyan through npm, using the following command: 
 
@@ -22,7 +20,7 @@ For the step name, you can find from https://github.com/chrisleekr/binance-tradi
 
 Pasting the output at an issue reply, will give useful information regarding your container and will probably be the only step needed in order to identify the cause of the issue.
 
-## How to disable local tunnel
+# How to disable local tunnel
 
 The local tunnel is a good way to expose your bot to the public; thus, you can access your frontend everywhere.
 
@@ -45,7 +43,7 @@ $ docker-compose -f docker-compose.server.yml up -d
 
 
 
-## Slack integration
+# Slack integration
 
 The bot notifies buy/sell actions to the Slack channel if you configure, which give you the notification when the action is executed.
 
