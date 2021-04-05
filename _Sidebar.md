@@ -1,4 +1,4 @@
-## binance-trading-bot
+## Binance Trading Bot
 * [[Home|Home]]
 * [[About binance-trading-bot|About]]
 * [[Installing binance-trading-bot|Install]]
