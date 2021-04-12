@@ -1,8 +1,9 @@
 ## Binance Trading Bot
 * [[Home|Home]]
-* [[About binance-trading-bot|About]]
-* [[Installing binance-trading-bot|Install]]
-* [[Configure binance-tradiing-bot|Configure]]
+* [[About Binance Trading Bot|About]]
+* [[Installation|Install]]
+* [[Configuration|Configure]]
+* [[How It Works|How-It-Works]]
 * [[Screenshots|Screenshots]]
 
 ### Options
