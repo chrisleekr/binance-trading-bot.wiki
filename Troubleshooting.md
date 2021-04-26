@@ -65,4 +65,5 @@ $ docker-compose -f docker-compose.server.yml up -d
 ```
 
 
-
+# How to get API from Binance
+TBC
