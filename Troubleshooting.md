@@ -67,3 +67,15 @@ $ docker-compose -f docker-compose.server.yml up -d
 
 # How to get API from Binance
 TBC
+
+# Alpine's APKINDEX.tar.gz temporary error (try again later)
+Edit Dockerfile
+
+Add
+```text
+RUN echo -e "http://nl.alpinelinux.org/alpine/v3.11/main\nhttp://nl.alpinelinux.org/alpine/v3.11/community" > /etc/apk/repositories
+```
+Before
+```text
+RUN apk add --no-cache make gcc g++ python
+```
