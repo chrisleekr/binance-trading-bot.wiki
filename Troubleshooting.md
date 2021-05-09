@@ -79,3 +79,29 @@ Before
 ```text
 RUN apk add --no-cache make gcc g++ python
 ```
+
+# How to fix Docker hanging at 'fetch' packages
+If you install the binance-trading-bot to a any machine which has custom MTU to the host interface (different from 1500 which is standard, you may encounter an issue when building the docker image, mainly in step 2/33 when the system tries to fetch APKINDEX, and it is hanging forever
+
+You need to check your MTU of main host network interface, see example below:
+
+```text
+ip a
+```
+Outcome
+```text
+2: ens3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1442 qdisc fq_codel state UP group default qlen 1000
+```
+By default, docker installation creates a docker0 network interface which has MTU of 1500. In the case above, the docker0 interface must also have MTU 1442 as the host interface.
+
+To do this, edit `daemon.json`, depending on your OS and installation this can be in multiple locations, please check official Docker documentation to see where to find it and modify it as below:
+```text
+{
+    "log-level":        "error",
+    "storage-driver":   "overlay2",
+    "mtu": 1442
+}
+```
+
+You might have different configuration in your Docker settings file, you only need to add the third line specifying the MTU for docker0 interface.
+Once again, MAKE SURE which is the MTU of your physical interface so you match it for docker0 interface to be the same.
