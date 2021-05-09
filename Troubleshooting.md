@@ -81,7 +81,7 @@ RUN apk add --no-cache make gcc g++ python
 ```
 
 # How to fix Docker hanging at 'fetch' packages
-If you install the binance-trading-bot to a any machine which has custom MTU to the host interface (different from 1500 which is standard, you may encounter an issue when building the docker image, mainly in step 2/33 when the system tries to fetch APKINDEX, and it is hanging forever
+If you install the binance-trading-bot to a any machine which has custom MTU to the host interface (different from 1500 which is standard), you may encounter an issue when building the docker image, mainly in step 2/33 when the system tries to fetch APKINDEX that the download never finishes and it's hanging for minutes or hours.
 
 You need to check your MTU of main host network interface, see example below:
 
