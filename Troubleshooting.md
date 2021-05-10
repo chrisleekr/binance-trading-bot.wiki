@@ -105,3 +105,21 @@ To do this, edit `daemon.json`, depending on your OS and installation this can b
 
 You might have different configuration in your Docker settings file, you only need to add the third line specifying the MTU for docker0 interface.
 Once again, MAKE SURE which is the MTU of your physical interface so you match it for docker0 interface to be the same.
+
+# How to fix clock desync
+
+When using docker on windows / docker on mac, it may be the case that the system clock of docker is not synced with
+the respective host system. This results in API errors (The call is made 1000ms in the future, or something similar).
+
+On windows, you can do:
+```
+wsl --shutdown
+```
+and the restart the Docker backend via the windows notification.
+
+On Mac you'll need to restart docker and it's VM.
+
+You can check the clock with:
+`docker run --rm -it alpine:latest /bin/sh`
+and then in the running machine: `while true; do date; sleep 1; done;` to print out the date each second.
+It should be the same as the synchronized host clock.
