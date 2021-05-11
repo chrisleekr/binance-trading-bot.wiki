@@ -123,3 +123,9 @@ You can check the clock with:
 `docker run --rm -it alpine:latest /bin/sh`
 and then in the running machine: `while true; do date; sleep 1; done;` to print out the date each second.
 It should be the same as the synchronized host clock.
+
+# Execution failed Code: -2010
+It means wrong configuration on **Global Settings**
+https://github.com/chrisleekr/binance-trading-bot/issues/165
+
+**Solution:** Read again `README.md` https://github.com/chrisleekr/binance-trading-bot#sell-signal
