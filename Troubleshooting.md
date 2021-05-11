@@ -63,11 +63,6 @@ BINANCE_SLACK_USERNAME=Chris
 ```bash
 $ docker-compose -f docker-compose.server.yml up -d 
 ```
-
-
-# How to get API from Binance
-TBC
-
 # Alpine's APKINDEX.tar.gz temporary error (try again later)
 Edit Dockerfile
 
@@ -129,3 +124,14 @@ It means wrong configuration on **Global Settings**
 https://github.com/chrisleekr/binance-trading-bot/issues/165
 
 **Solution:** Read again `README.md` https://github.com/chrisleekr/binance-trading-bot#sell-signal
+
+# Setup cronjob to restart the bot periodically
+
+Refer: https://crontab.guru/
+
+```
+$ sudo su
+$ crontab -e
+
+0 * * * * /usr/bin/docker restart binance-bot
+```
