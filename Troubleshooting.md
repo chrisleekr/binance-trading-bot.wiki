@@ -140,7 +140,7 @@ $ crontab -e
 ```
 npm run docker:build:win
 ```
-By default it will build `production` build, to build `development` build, use:
+By default it will build `production`, to build `development`, use:
 ```
 npm run docker:build:win -- -env dev
 ```
