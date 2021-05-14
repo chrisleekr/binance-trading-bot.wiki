@@ -101,7 +101,7 @@ To do this, edit `daemon.json`, depending on your OS and installation this can b
 You might have different configuration in your Docker settings file, you only need to add the third line specifying the MTU for docker0 interface.
 Once again, MAKE SURE which is the MTU of your physical interface so you match it for docker0 interface to be the same.
 
-UPDATE 14.04.2021: On bridged mode networking (configured in docker-compose.yml file) , the containers are started as "veth" interfaces all together grouped in a "br0" bridge, and disregarding the setting above. The setting above is only used on "host networking" where all containers are using "docker0" interface.
+UPDATE 14.05.2021: On bridged mode networking (configured in docker-compose.yml file) , the containers are started as "veth" interfaces all together grouped in a "br0" bridge, and disregarding the setting above. The setting above is only used on "host networking" where all containers are using "docker0" interface.
 
 Here you need to edit "docker-compose.server.yml" and down to the bottom where the networks are defined, make sure it looks like this:
 
