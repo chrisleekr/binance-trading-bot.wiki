@@ -101,6 +101,23 @@ To do this, edit `daemon.json`, depending on your OS and installation this can b
 You might have different configuration in your Docker settings file, you only need to add the third line specifying the MTU for docker0 interface.
 Once again, MAKE SURE which is the MTU of your physical interface so you match it for docker0 interface to be the same.
 
+UPDATE 14.04.2021: On bridged mode networking (configured in docker-compose.yml file) , the containers are started as "veth" interfaces all together grouped in a "br0" bridge, and disregarding the setting above. The setting above is only used on "host networking" where all containers are using "docker0" interface.
+
+Here you need to edit "docker-compose.server.yml" and down to the bottom where the networks are defined, make sure it looks like this:
+
+```text
+networks:
+  internal:
+    driver: bridge
+    driver_opts:
+        com.docker.network.driver.mtu: 1442
+```
+
+As you can see, there are 2 lines added, "driver_opts" which says that the following value will be a driver option to setup, and "com.docker.network.driver.mtu" which is the actual configuration to modify. Here, change "1442" to whatever custom MTU you have on your VM host interface.
+
+This issue happens mostly when deploying the bot on instances in public clouds like Azure/Openstack/AWS/OCI where the networking is SDN and it provides custom MTU to instances/VM because of encapsulation configuration on the underlaying infrastructure.
+
+
 # How to fix clock desync
 
 When using docker on windows / docker on mac, it may be the case that the system clock of docker is not synced with
