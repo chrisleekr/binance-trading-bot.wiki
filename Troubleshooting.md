@@ -135,3 +135,12 @@ $ crontab -e
 
 0 * * * * /usr/bin/docker restart binance-bot
 ```
+
+# Building docker image under Windows with PowerShell
+```
+npm run docker:build:win
+```
+By default it will build `production` build, to build `development` build, use:
+```
+npm run docker:build:win -- -env dev
+```
