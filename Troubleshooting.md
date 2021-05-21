@@ -161,3 +161,29 @@ By default it will build `production`, to build `development`, use:
 ```
 npm run docker:build:win -- -env dev
 ```
+
+# Binance API error - EAI_AGAIN
+
+Occasionally, the bot sends the following errors to Slack. This is not a bot issue. It means the bot could not receive the response from Binance API within the expected time. The cause of this issue can be:
+
+- Slow network between the bot and Binance API
+- Server performance
+- Binance API may be down (never happened yet)
+
+
+```
+Execution failed (00:39:23.138)
+Job: Trailing Trade Indicator
+Code: EAI_AGAIN
+Message:
+request to https://api.binance.com/api/v3/account?timestamp=1621557558124&signature=xxx failed, reason: getaddrinfo EAI_AGAIN api.binance.com
+Stack:
+FetchError: request to https://api.binance.com/api/v3/account?timestamp=1621557558124&signature=xxx failed, reason: getaddrinfo EAI_AGAIN api.binance.com
+    at ClientRequest.<anonymous> (/srv/node_modules/node-fetch/index.js:133:11)
+    at ClientRequest.emit (events.js:315:20)
+    at TLSSocket.socketErrorListener (_http_client.js:469:9)
+    at TLSSocket.emit (events.js:315:20)
+    at emitErrorNT (internal/streams/destroy.js:106:8)
+    at emitErrorCloseNT (internal/streams/destroy.js:74:3)
+    at processTicksAndRejections (internal/process/task_queues.js:80:21)
+```
