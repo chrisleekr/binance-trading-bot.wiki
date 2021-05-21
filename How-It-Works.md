@@ -1,12 +1,10 @@
-# Trading Strategy
-
-## Buy Signal
+# Buy Signal
 
 The bot will continuously monitor the lowest value for the period of the candles. Once the current price reaches the lowest price, then the bot will place a STOP-LOSS-LIMIT order to buy. If the current price continuously falls, then the bot will cancel the previous order and re-place the new STOP-LOSS-LIMIT order with the new price.
 
 - The bot will not place a buy order if has enough coin (typically over $10 worth) to sell when reaches the trigger price for selling.
 
-### Buy Scenario
+## Buy Scenario
 
 Let say, if the buy configurations are set as below:
 
@@ -55,14 +53,14 @@ And if the market changes as below in the next tick:
 
 Then the current price reaches the stop price ($99.99); hence, the order will be executed with the limit price ($100.089).
 
-## Sell Signal
+# Sell Signal
 
 If there is enough balance for selling and the last buy price is recorded in the bot, then the bot will start monitoring the sell signal. Once the current price reaches the trigger price, then the bot will place a STOP-LOSS-LIMIT order to sell. If the current price continuously rises, then the bot will cancel the previous order and re-place the new STOP-LOSS-LIMIT order with the new price.
 
 - If the coin is worth less than typically $10 (minimum notional value), then the bot will remove the last buy price because Binance does not allow to place an order of less than $10.
 - If the bot does not have a record for the last buy price, the bot will not sell the coin.
 
-### Sell Scenario
+## Sell Scenario
 
 Let say, if the sell configurations are set as below:
 
@@ -86,7 +84,7 @@ In the next tick, the market changes as below:
 - Current price: $105
 - Trigger price: $105
 
-The bot will place new STOP-LOSS-LIMIT order for selling because the current price ($105) is higher or equal to the trigger price ($105). For the simple calculation, I do not take an account for the commission. In real trading, the quantity may be different. The new sell order will be placed as below:
+The bot will place new STOP-LOSS-LIMIT order for selling because the current price ($105) is higher or equal than the trigger price ($105). For the simple calculation, I do not take an account for the commission. In real trading, the quantity may be different. The new sell order will be placed as below:
 
 - Stop price: $105 \* 0.98 = $102.9
 - Limit price: $105 \* 0.979 = $102.795
@@ -112,12 +110,36 @@ And if the market changes as below in the next tick:
 
 The current price reaches the stop price ($103.88); hence, the order will be executed with the limit price ($103.774).
 
+#### Sell Stop-Loss Scenario
+
+Let say, if the sell Stop-Loss configurations are set as below:
+
+- Max loss percentage: 0.90
+- Temporary disable for buying (minutes): 60
+
+And the market is as below:
+
+- Current price: $95
+- Last buy price: $100
+- Stop-Loss price: $90
+
+Then the bot will not place a Stop-Loss order because the Stop-Loss price ($90) is less than the current price ($95).
+
+If the price is continuously falling, then the bot will keep monitoring until the price reaches the Stop-Loss price.
+
+In the next tick, the market changes as below:
+
+- Current price: $90
+- Stop-Loss price: $90
+
+The bot will place a new MARKET order for selling because the current price ($90) is less or equal than the Stop-Loss price ($90). In real trading, the quantity may be different.
+
+The bot will also set the symbol to be temporarily disabled for 60 minutes to avoid buying/sell continuously. In the frontend, the action will display the pause icon and how long left to be enabled again. The symbol can be enabled by clicking the play icon.
+
+
 # Detail processes
 
 This section is to describe how the bot is working in a detailed explanation for who can understand without understanding actual code.
-
-Note that this document is valid from version 0.0.66 onwards.
-
 
 The bot is consisting of two cronjobs that run every second (tick).
 
@@ -127,22 +149,7 @@ To avoid API limits, candles/open orders will retrieve for the specific symbol i
 
 ### Steps
 
-1. Get global configuration
-2. Get the next symbol to process
-3. If the symbol is locked, it does not process, wait for the next tick
-4. Lock the symbol
-5. Get symbol configuration
-6. Get account information 
-  - Call Binance API `/v3/account`.
-  - Save the account information to the cache
-7. Get indicators for the symbol
-  - Call Binance API `/v3/klines` for the symbol
-  - Retrieve candles based on the configuration. i.e. BTCUSDT, 30m, 100
-  - Get the lowest price from the candles 
-8. Get open orders for the symbol
-  - Call Binance API `/v3/openOrders` for the symbol
-9. Save data to cache
-
+TBD
 
 ## Trailing Trade
 
