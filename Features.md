@@ -2,7 +2,7 @@
 
 The bot is using the concept of trailing buy/sell order which allows following the price fall/rise.
 
-# Manual trade
+# Convert small balances to BNB
 
 The bot is now supporting manual trade per symbol and all symbols. It will automatically re-calculate the last buy price if exists.
 
