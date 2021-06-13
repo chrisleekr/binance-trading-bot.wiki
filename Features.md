@@ -2,11 +2,11 @@
 
 The bot is using the concept of trailing buy/sell order which allows following the price fall/rise.
 
-# Convert small balances to BNB
+# Support manual trade
 
 The bot is now supporting manual trade per symbol and all symbols. It will automatically re-calculate the last buy price if exists.
 
-# Dust transfer
+# Convert small balances to BNB
 
 The bot is now supporting dust transfer to convert balances with a valuation below 0.0003 BTC to BNB once every 6 hours.
 
