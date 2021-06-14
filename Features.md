@@ -2,7 +2,7 @@
 
 The bot is using the concept of trailing buy/sell order which allows following the price fall/rise.
 
-# Support manual trade
+# Manual trade
 
 The bot is supporting manual trade per symbol and all symbols. It will automatically re-calculate the last buy price if exists.
 
