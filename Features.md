@@ -10,10 +10,9 @@ The bot is supporting manual trade per symbol and all symbols. It will automatic
 
 The bot is supporting dust transfer to convert balances with a valuation below 0.0003 BTC to BNB once every 6 hours.
 
-# Monitoring all symbols
+# Trade all symbols
 
-The bot is supporting all symbols such as ETHBTC, XRPBTC. As a result, the maximum purchase amount configuration has been updated in the global
-configuration.
+The bot is supporting trades for all symbols such as ETHBTC, XRPBTC. As a result, the maximum purchase amount configuration has been updated in the global configuration.
 
 The max purchase amount now can be configured for the quote asset. The quote asset is the coin you use to buy the base asset. For example, for BTCUSDT, BTC
 is the base asset, USDT is the quote asset.
