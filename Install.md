@@ -10,7 +10,7 @@ Or use the frontend to adjust configurations after launching the application.
 
 ## How to install
 
-1. Install the Windows installer: [Binance Trading Bot](https://linkify.me/6HKn8zc) then create `.env` file based on `.env.dist`.
+1. Create `.env` file based on `.env.dist`.
 
    | Environment Key                | Description                       | Sample Value   |
    | ------------------------------ | --------------------------------- | -------------- |
