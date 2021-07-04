@@ -67,6 +67,6 @@ The bot will place an order as the current price ($119) is lower than the trigge
 This strategy will help to avoid buying the coin with the highest price. 
 
 If interested, take a look at this issue
-[#82](https://github.com/chrisleekr/binance-trading-bot/issues/82)
+[#82](https://github.com/chrisleekr/binance-trading-bot/issues/82).
 
 Thanks, [@habibalkhabbaz](https://github.com/habibalkhabbaz) for the contribution!
