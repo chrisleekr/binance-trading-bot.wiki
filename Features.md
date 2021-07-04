@@ -27,7 +27,7 @@ A default value will be dynamically calculated based on the symbol's minimum not
 The bot is monitoring all coins every second. However, updating the indicators for the symbol cannot update every second because of the API limit.
 As a result, I had to introduce the lock mechanism for the symbol. The frontend will display the lock icon when the symbol is updating the indicators in the background. During updating the indicators, the bot will not process the order.
 
-If interested, take a look this PR
+If interested, take a look at this PR
 [#77](https://github.com/chrisleekr/binance-trading-bot/pull/77)
 
 # Stop-Loss
@@ -37,3 +37,36 @@ The bot is supporting Stop-Loss for preventing the loss than configured. In the 
 For example, let's assume it is configured `Max loss percentage` to be `0.8` and `Temporary disable for buying` to be 60. The last buy price is `$100`. Then the bot will calculate the Stop-Loss trigger price as `$80`. When the current price reaches `$80`, the bot will place the market order.
 
 At the moment, the bot only supports the market order.
+
+# Restrict buying with ATH price
+
+The bot is supporting to prevent buying action when the buy trigger price is higher than the ATH price. In the configuration, you can enable "ATH Buy Restriction" and set the interval and limit for calculating the ATH price. 
+
+For example, let's assume you have configured as below:
+- ATH Buy Restriction Enabled: true
+- Interval: 1d
+- Limit: 30
+- Restriction price percentage: 0.8
+
+And the market is as below:
+- ATH price: $150
+- ATH restricted price (-20%): $120
+- Trigger price: $129
+- Current price: $130
+
+Then the bot will not place an order as the current price ($130) is higher than ATH restricted price ($120). 
+
+And the market changes as below:
+- ATH price: $150
+- ATH restricted price (-20%): $120
+- Trigger price: $120
+- Current price: $119
+
+The bot will place an order as the current price ($119) is lower than the trigger price ($120) and ATH restricted price ($120).
+
+This strategy will help to avoid buying the coin with the highest price. 
+
+If interested, take a look at this issue
+[#82](https://github.com/chrisleekr/binance-trading-bot/issues/82)
+
+Thanks, @habibalkhabbaz for the contribution!
