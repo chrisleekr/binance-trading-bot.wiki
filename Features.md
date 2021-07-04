@@ -69,4 +69,4 @@ This strategy will help to avoid buying the coin with the highest price.
 If interested, take a look at this issue
 [#82](https://github.com/chrisleekr/binance-trading-bot/issues/82)
 
-Thanks, @habibalkhabbaz for the contribution!
+Thanks, [@habibalkhabbaz](https://github.com/habibalkhabbaz) for the contribution!
