@@ -4,7 +4,6 @@
 * [[Configuration|Configure]]
 * [[How It Works|How-It-Works]]
 * [[Features|Features]]
-* [[Screenshots|Screenshots]]
 
 ### Options
 * [[Global Settings|Global Settings]]
