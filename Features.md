@@ -70,3 +70,23 @@ If interested, take a look at this issue
 [#82](https://github.com/chrisleekr/binance-trading-bot/issues/82).
 
 Thanks, [@habibalkhabbaz](https://github.com/habibalkhabbaz) for the contribution!
+
+# Secure frontend with password
+
+The bot can now be protected by the password. It provides two methods to protect the frontend:
+Show password screen, protect the list
+Display the list, but protect the actions
+The bot uses [JsonWebToken](https://jwt.io/) to authorise the frontend and the server. 
+
+To use the password authentication, firstly, configure the following configurations in the `.env` file before launching the docker-compose.
+
+```
+## Authentication
+BINANCE_AUTHENTICATION_ENABLED=true
+### Please set your own password.
+BINANCE_AUTHENTICATION_PASSWORD=123456
+```
+
+Once you launch the bot, you will see bot options, which you can set lock list in the frontend global setting.
+Lock List: If enabled, the bot will show the login screen before showing the list. If disabled, the bot will display the list, but all actions will be disabled. To unlock, click the icon on the top right.
+Lock after: Set the minutes to allow authentication. Once the time passes the configured minutes, the bot will be automatically locked.
