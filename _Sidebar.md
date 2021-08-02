@@ -1,6 +1,5 @@
 ## Binance Trading Bot
 * [[Home|Home]]
-* [[About Binance Trading Bot|About]]
 * [[Installation|Install]]
 * [[Configuration|Configure]]
 * [[How It Works|How-It-Works]]
