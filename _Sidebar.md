@@ -12,10 +12,10 @@
 * [[Troubleshooting|Troubleshooting]]
 
 ### Licenses
-* [[Licenses|Licenses]]
+* [[Licenses|https://github.com/chrisleekr/binance-trading-bot/blob/master/LICENSE]]
 
-### Developers Corner
-* [[Developers Corner|Developers-Corner]]
+### Development
+* [[Developers Corner|https://github.com/chrisleekr/binance-trading-bot/blob/master/DEVELOPMENT.md]]
 
 ### Changelog
 * [[Changelog|https://github.com/chrisleekr/binance-trading-bot/blob/master/CHANGELOG.md]]
