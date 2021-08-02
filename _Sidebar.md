@@ -10,10 +10,6 @@
 
 ### Help
 * [[Troubleshooting|Troubleshooting]]
-* [[FAQ (Frequently Asked Questions)|FAQ]]
-
-### Contact
-* [[Contact|Contact]]
 
 ### Licenses
 * [[Licenses|Licenses]]
