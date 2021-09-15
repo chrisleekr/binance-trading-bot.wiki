@@ -23,17 +23,21 @@ d924f279a5cb   chrisleekr/binance-trading-bot:latest   "docker-entrypoint.s…" 
 If one of the containers is not up and running, then get the logs of the container.
 
 ```bash
-$ docker logs <container-name> --tail=1000
+$ docker logs <container-name> --tail=1000 > error.log
+$ cat error.log
 ```
 
 i.e. 
 ```bash
-$ docker logs binance-bot --tail=1000
+$ docker logs binance-bot --tail=1000 > error.log
+$ cat error.log
 ```
 
 If you see an error message that you don't understand, first search whether other traders had the same issue or not.
 If you cannot find the issue the same as you, then open a new issue with the log message. 
 Please make sure the issue is related to the bot. 
+
+If the error log is very long, then use https://gist.github.com/ or https://pastebin.com/
 
 
 # How to get the logs by installing `bunyan` npm package
