@@ -39,7 +39,6 @@ Please make sure the issue is related to the bot.
 
 If the error log is very long, then use https://gist.github.com/ or https://pastebin.com/
 
-
 # How to get the logs by installing `bunyan` npm package
 
 In case things go the unexpected way, or you are asked by someone to provide logs of your bot in the issues area, kindly install bunyan through npm, using the following command: 
@@ -228,4 +227,24 @@ FetchError: request to https://api.binance.com/api/v3/account?timestamp=16215575
     at emitErrorNT (internal/streams/destroy.js:106:8)
     at emitErrorCloseNT (internal/streams/destroy.js:74:3)
     at processTicksAndRejections (internal/process/task_queues.js:80:21)
+```
+
+
+# How to reset all configurations and start again.
+
+For some reason, if you want to restart everything again, then simply run the following commands:
+
+```bash
+$ docker-compose -f docker-compose.server.yml down -v
+$ docker-compose -f docker-compose.server.yml pull
+$ docker-compose -f docker-compose.server.yml up -d
+```
+
+If you want to remove all images and volumes, then do these commands:
+
+```bash
+$ docker-compose -f docker-compose.server.yml down -v
+$ docker system prune --volumes -a
+$ docker-compose -f docker-compose.server.yml pull
+$ docker-compose -f docker-compose.server.yml up -d
 ```
