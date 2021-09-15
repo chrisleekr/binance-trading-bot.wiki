@@ -39,6 +39,8 @@ Please make sure the issue is related to the bot.
 
 If the error log is very long, then use https://gist.github.com/ or https://pastebin.com/
 
+If you want to reset everything and start again, refer [this section](https://github.com/chrisleekr/binance-trading-bot/wiki/Troubleshooting#how-to-reset-all-configurations-and-start-again).
+
 # How to get the logs by installing `bunyan` npm package
 
 In case things go the unexpected way, or you are asked by someone to provide logs of your bot in the issues area, kindly install bunyan through npm, using the following command: 
@@ -230,7 +232,7 @@ FetchError: request to https://api.binance.com/api/v3/account?timestamp=16215575
 ```
 
 
-# How to reset all configurations and start again.
+# How to reset all configurations and start again
 
 For some reason, if you want to restart everything again, then simply run the following commands:
 
