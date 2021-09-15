@@ -1,3 +1,41 @@
+# How to get the error message
+
+Firstly, if you are not developing this bot, then you should use `docker-compose.server.yml`.
+
+```
+docker-compose -f docker-compose.server.yml pull
+docker-compose -f docker-compose.server.yml up -d
+```
+
+Secondly, you must configure the environment parameter correctly.
+Refer https://github.com/chrisleekr/binance-trading-bot#how-to-use
+
+If you have an issue accessing the frontend or something went wrong, the first thing you should do is whether docker containers are running correctly.
+
+```bash
+$ docker ps -a                                                                                                                                               
+CONTAINER ID   IMAGE                                   COMMAND                  CREATED          STATUS          PORTS                                   NAMES
+0603ab912881   mongo:3.2.20-jessie                     "docker-entrypoint.s…"   40 seconds ago   Up 39 seconds   27017/tcp                               binance-mongo
+4d5e2c64cfde   redis:6.2                               "docker-entrypoint.s…"   40 seconds ago   Up 39 seconds   6379/tcp                                binance-redis
+d924f279a5cb   chrisleekr/binance-trading-bot:latest   "docker-entrypoint.s…"   40 seconds ago   Up 39 seconds   0.0.0.0:8080->80/tcp, :::8080->80/tcp   binance-bot
+```
+
+If one of the containers is not up and running, then get the logs of the container.
+
+```bash
+$ docker logs <container-name> --tail=1000
+```
+
+i.e. 
+```bash
+$ docker logs binance-bot --tail=1000
+```
+
+If you see an error message that you don't understand, first search whether other traders had the same issue or not.
+If you cannot find the issue the same as you, then open a new issue with the log message. 
+Please make sure the issue is related to the bot. 
+
+
 # How to get the logs by installing `bunyan` npm package
 
 In case things go the unexpected way, or you are asked by someone to provide logs of your bot in the issues area, kindly install bunyan through npm, using the following command: 
