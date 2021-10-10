@@ -102,10 +102,32 @@ There are two configurations for the feature:
 - Max loss percentage
 - Temporary disable for buying
 
-The bot will calculate the stop-loss trigger price based on the max loss percentage. For example, your last buy price is `10000` and the max loss percentage is `0.8`, then when the current price reaches `8000`, the bot will place an order a `MARKET` order to sell all your balance.
-
 After placing the order, the bot will disable the action to avoid buy and sell because falling the price is expected.
 If you set the temporary disable for buying as `60`, then the bot will disable the action for 60 minutes. After 60 minutes later, the bot will resume monitoring for the buy signal.
+
+Let say, if the sell Stop-Loss configurations are set as below:
+
+- Max loss percentage: 0.90
+- Temporary disable for buying (minutes): 60
+
+And the market is as below:
+
+- Current price: $95
+- Last buy price: $100
+- Stop-Loss price: $90
+
+Then the bot will not place a Stop-Loss order because the Stop-Loss price ($90) is less than the current price ($95).
+
+If the price is continuously falling, then the bot will keep monitoring until the price reaches the Stop-Loss price.
+
+In the next tick, the market changes as below:
+
+- Current price: $90
+- Stop-Loss price: $90
+
+The bot will place a new MARKET order for selling because the current price ($90) is less or equal than the Stop-Loss price ($90). In real trading, the quantity may be different.
+
+The bot will also set the symbol to be temporarily disabled for 60 minutes to avoid buying/sell continuously. In the frontend, the action will display the pause icon and how long left to be enabled again. The symbol can be enabled by clicking the play icon.
 
 ### TradingView
 
