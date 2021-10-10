@@ -2,11 +2,12 @@
 * [[Home|Home]]
 * [[Installation|Install]]
 * [[Configuration|Configure]]
-* [[How It Works|How-It-Works]]
 * [[Features|Features]]
 
-### Options
-* [[Global Settings|Global Settings]]
+### How it works
+* [[Trailing Buy/Sell|How-It-Works]]
+* [[Buy Scenario|Buy-Scenario]]
+* [[Sell Scenario|Sell-Scenario]]
 
 ### Help
 * [[Troubleshooting|Troubleshooting]]
