@@ -8,6 +8,7 @@
 * [[Trailing Buy/Sell|How-It-Works]]
 * [[Buy Scenario|Buy-Scenario]]
 * [[Sell Scenario|Sell-Scenario]]
+* [[Bot Options|Bot-Options]]
 
 ### Help
 * [[Troubleshooting|Troubleshooting]]
