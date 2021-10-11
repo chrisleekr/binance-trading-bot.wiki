@@ -1,0 +1,66 @@
+## Authentication
+
+The bot supports to protect the frontend from unauthorised accesses since the bot can be public via the local tunnel.
+
+You can enable the authentication from the configuration. 
+
+To activate authentication, you must configure the following environment parameters in the `.env` file
+
+| Environment Key                | Description                                                               | Sample Value                                                                                       |
+| ------------------------------ | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| BINANCE_AUTHENTICATION_ENABLED | Enable/Disable frontend authentication                                    | true  |
+| BINANCE_AUTHENTICATION_PASSWORD | Frontend password                                                        | 123456 |
+
+And there are extra configurations in the global setting.
+
+- Lock list
+- Lock after
+
+If you enable the lock list, then the bot will show the login screen before showing the list. If disable the option for lock list, then the bot will display the coin list and hide all actions until login with a password.
+
+The lock after option will remember the login for the configuration time. 
+
+## Auto-trigger buy
+
+The bot can automatically place new buy order after selling all the coins. This auto-trigger buy action will be automatically queued and once queue time is expired, then it will place an order.
+
+There are configurations in the global setting.
+
+- Enabled
+- Trigger after: The bot will wait for triggering buy based on this config value.
+- Conditions
+  - Re-schedule when the current price is over ATH restriction: The bot will reschedule the auto-trigger buy action until the current price is under the ATH restriction price.
+  - Re-schedule when the action is disabled: The bot will reschedule the auto-trigger by action if the symbol is disabled.
+- TradingView
+  - Allow auto-buy trigger when the recommendation is Strong buy: When TradingView recommendation is not Strong buy, the bot will reschedule the auto-trigger buy action.
+  - Allow auto-buy trigger when the recommendation is Buy: When TradingView recommendation is not Buy, the bot will reschedule the auto-trigger buy action.
+
+## Order Limit
+
+The bot can limit the buy open orders and maximum open trades. 
+
+There are configurations in the global setting.
+
+- Enabled
+- Maximum buy open orders: The bot will not place a buy order if the current buy open orders are exceeded this config value.
+- Maximum open trades: The bot will not place a buy order if open trades are exceeded this config value.
+
+The open trade means, number of symbols recorded with the last buy price.
+Let say if you set the maximum open trades as 5 and there are 5 symbols already recorded with the last buy price, then the bot will not place more buy orders.
+
+However, there are exceptions. 
+- If the buy action is triggered by the auto-trigger buy action
+- If the buy action is triggered by the manual trade
+
+So you may see some orders exceeding your configured maximum open trades.
+
+## TradingView
+
+You can configure TradingView interval and data expiration.
+
+There are configurations in the global settings.
+
+- Interval: You can set s different interval to monitor TradingView technical analysis.
+- Use data only updated within: You can set to ignore the old data.
+
+
