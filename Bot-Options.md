@@ -61,6 +61,7 @@ You can configure TradingView interval and data expiration.
 There are configurations in the global settings.
 
 - Interval: You can set s different interval to monitor TradingView technical analysis.
-- Use data only updated within: You can set to ignore the old data.
+- Use data only updated within: You can set to ignore the old data if passed the configured minutes.
+- If data passed allowed updated: You can set to ignore the old data or do not trigger the buy if passed the configured minutes in `Use data only updated within`.
 
 
