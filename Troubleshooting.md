@@ -193,7 +193,7 @@ Refer: https://crontab.guru/
 $ sudo su
 $ crontab -e
 
-0 * * * * /usr/bin/docker restart binance-bot
+0 * * * * /usr/bin/docker restart binance-bot tradingview
 ```
 
 # Building docker image under Windows with PowerShell
