@@ -90,3 +90,17 @@ BINANCE_AUTHENTICATION_PASSWORD=123456
 Once you launch the bot, you will see bot options, which you can set lock list in the frontend global setting.
 Lock List: If enabled, the bot will show the login screen before showing the list. If disabled, the bot will display the list, but all actions will be disabled. To unlock, click the icon on the top right.
 Lock after: Set the minutes to allow authentication. Once the time passes the configured minutes, the bot will be automatically locked.
+
+
+# TradingView Technical Analysis
+
+The bot is integrated with TradingView Technical Analysis to be able to buy/sell based on the recommendation.
+
+To know how it works, here are a detailed explanation based on the options.
+
+- Bot options - Auto-trigger buy: https://github.com/chrisleekr/binance-trading-bot/wiki/Bot-Options#auto-trigger-buy
+- Bot options - TradingView: https://github.com/chrisleekr/binance-trading-bot/wiki/Bot-Options#tradingview
+- Buy configuration: https://github.com/chrisleekr/binance-trading-bot/wiki/Buy-Scenario#tradingview
+- Sell configuration: https://github.com/chrisleekr/binance-trading-bot/wiki/Sell-Scenario#tradingview
+
+
