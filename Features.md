@@ -98,9 +98,9 @@ The bot is integrated with TradingView Technical Analysis to be able to buy/sell
 
 To know how it works, here are a detailed explanation based on the options.
 
-- Bot options - Auto-trigger buy: https://github.com/chrisleekr/binance-trading-bot/wiki/Bot-Options#auto-trigger-buy
-- Bot options - TradingView: https://github.com/chrisleekr/binance-trading-bot/wiki/Bot-Options#tradingview
-- Buy configuration: https://github.com/chrisleekr/binance-trading-bot/wiki/Buy-Scenario#tradingview
-- Sell configuration: https://github.com/chrisleekr/binance-trading-bot/wiki/Sell-Scenario#tradingview
+- [[Bot options - Auto-trigger buy|Bot-Options#auto-trigger-buy]]
+- [[Bot options - TradingView|Bot-Options#tradingview]]
+- [[Buy scenario with TradingView|Buy-Scenario#tradingview]]
+- [[Sell scenario with TradingView|Sell-Scenario#tradingview]]
 
 
