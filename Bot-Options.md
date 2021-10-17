@@ -76,6 +76,8 @@ There is a configuration in the global settings.
 
 - Delete after: You can set the minutes to delete the log. If the log is older than the configured minutes, the log will be removed from the database.
 
+Note that the bot will check the last message and will not save if the new message was the same as the last message to prevent logging data is exploding in MongoDB.
+
 This setting may impact the storage usage of the bot if you change it. So use with caution.
 
 
