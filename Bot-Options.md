@@ -65,3 +65,17 @@ There are configurations in the global settings.
 - If data passed allowed updated: You can set to ignore the old data or do not trigger the buy if passed the configured minutes in `Use data only updated within`.
 
 
+## Logs
+
+The bot is storing the last 30 minutes logs in MongoDB.
+The logs will help to find out why the bot decided to do certain actions.
+
+You are also able to export by clicking the export button.
+
+There is a configuration in the global settings.
+
+- Delete after: You can set the minutes to delete the log. If the log is older than the configured minutes, the log will be removed from the database.
+
+This setting may impact the storage usage of the bot if you change it. So use with caution.
+
+
