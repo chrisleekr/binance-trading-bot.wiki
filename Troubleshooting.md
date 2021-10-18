@@ -187,6 +187,8 @@ https://github.com/chrisleekr/binance-trading-bot/issues/165
 
 # Setup cronjob or scheduled task to restart the bot periodically
 
+We can setup a cronjob or scheduled task depending on the environment where the bot is running on (Unix-like environment or Windows), to restart the bot periodically (which may solve some issues). 
+
 ## Cronjob for Unix environments
 
 Refer: https://crontab.guru/
