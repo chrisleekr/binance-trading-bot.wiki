@@ -47,7 +47,7 @@ The bot will also set the symbol to be temporarily disabled for 60 minutes to av
 
 The bot is integrated with TradingView technical analysis page.
 
-If you enable forcing sell when the TradingView recommendation is `Sell` or `Strong sell`, then the bot will place a `MARKET` order to sell all your balance. 
+If you enable forcing sell when the TradingView recommendation is `Netural`, `Sell` or `Strong sell`, then the bot will place a `MARKET` order to sell all your balance. 
 
 However, the bot will only execute the forcing sell feature based on the TradingView recommendation if:
 
@@ -62,4 +62,5 @@ You should know:
 - After placing the market order, the bot will not disable the action as the stop-loss feature do.
 - It can cause a loss on your profit. 
 - If the auto-trigger buy action is enabled, then the bot will attempt to place a buy order. 
+- The market sell will be considered as `Stop Loss` in the close trades. 
 
