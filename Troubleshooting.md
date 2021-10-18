@@ -185,7 +185,9 @@ https://github.com/chrisleekr/binance-trading-bot/issues/165
 
 **Solution:** Read again `README.md` https://github.com/chrisleekr/binance-trading-bot#sell-signal
 
-# Setup cronjob to restart the bot periodically
+# Setup cronjob or scheduled task to restart the bot periodically
+
+## Cronjob for Unix environments
 
 Refer: https://crontab.guru/
 
@@ -195,6 +197,24 @@ $ crontab -e
 
 0 * * * * /usr/bin/docker restart binance-bot tradingview
 ```
+
+## Scheduled Task for Windows environments
+
+Refer (for command line): https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create 
+
+The equivalent of cronjobs in Windows are **Scheduled Tasks**, you can open its GUI in Windows by searching by name or following the steps:
+- Windows 11: `Start -> Control Panel -> Windows Tools -> Schedule tasks`
+- Windows 10: `Start -> Control Panel -> Administrative Tools -> Schedule tasks`
+
+You can also set a scheduled task same as the cronjob above with a command like this:
+```batch
+schtasks /create /tn "Restart Binance Bot" /tr "docker restart binance-bot tradingview" /sc daily /st 00:00
+```
+Where:
+ - `/tn`: Specifies a name for the task.
+ - `/tr`: Specifies the program or command that the task runs.
+ - `/sc`: Specifies the schedule type (see refer for supported values).
+ - `/st`: Specifies the start time for the task, using the 24-hour time format, HH:mm.
 
 # Building docker image under Windows with PowerShell
 ```
