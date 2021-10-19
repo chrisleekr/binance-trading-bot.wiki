@@ -272,3 +272,70 @@ $ docker system prune --volumes -a
 $ docker-compose -f docker-compose.server.yml pull
 $ docker-compose -f docker-compose.server.yml up -d
 ```
+
+
+# Why the bot didn't sell all coins when I configured 100% to sell?
+
+The question seems to be raised frequently. So here is the reason why it didn't sell all of the coins when you configured 100% to sell.
+
+The code for selling the coin is here - [https://github.com/chrisleekr/binance-trading-bot/blob/master/app/cronjob/trailingTrade/step/place-sell-order.js](https://github.com/chrisleekr/binance-trading-bot/blob/master/app/cronjob/trailingTrade/step/place-sell-order.js#L77)
+
+The key points are:
+- The bot will deduct the commission `0.1%` from the order quantity. 
+- If the step size of the symbol is `1`, then most likely you will leave 1 base asset.
+- This calculation applies the same when you trade in Binance.
+
+Let me explain further with examples. Note that the below example may change if Binance updates its symbol information.
+
+You can do the calculation in CodePen - [https://codepen.io/chrisleekr/full/mdMEEKj](https://codepen.io/chrisleekr/full/mdMEEKj)
+
+The below calculation is using following grid trade percentages:
+
+- Stop percentage: 0.98 (98%)
+- Limit percentage: 0.97 (97%)
+- Sell percentage: 1 (100%)
+
+## BNBUSDT
+
+Sell configuration is:
+
+```text
+Tick size (price precision): 0.10000000 = 1
+Step size (lot precision): 0.00100000 = 3
+
+Sell trigger price: 487.5 USDT
+Balance before sell: 0.029 BNB
+Estimated USDT: 487.5 USDT * 0.029 BNB = 14.1375 USDT
+```
+
+Sell order params will be:
+
+```text
+Stop price: 477.7 USDT
+Limit price: 472.8 USDT
+Order quantity: 0.028 BNB
+Estimated after sell: 13.2384 USDT
+```
+
+## FTMBUSD
+
+Sell configuration is:
+
+```
+Tick size (price precision): 0.00010000 = 4
+Step size (lot precision): 1.00000000 = 0
+
+Sell trigger price: 2.3 BUSD
+Balance before sell: 9 FTM
+Estimated BUSD: 487.5 BUSD * 9 FTM = 20.7 BUSD
+```
+
+Sell order params will be:
+
+```text
+Stop price: 2.254 BUSD
+Limit price: 2.231 BUSD
+Order quantity: 8 FTM
+Estimated after sell: 17.848 BUSD
+```
+
