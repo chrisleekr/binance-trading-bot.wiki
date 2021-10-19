@@ -35,6 +35,8 @@ There are configurations in the global setting.
   - Allow auto-buy trigger when the recommendation is Strong buy: When TradingView recommendation is not Strong buy, the bot will reschedule the auto-trigger buy action.
   - Allow auto-buy trigger when the recommendation is Buy: When TradingView recommendation is not Buy, the bot will reschedule the auto-trigger buy action.
 
+Note that the TradingView technical analysis will be updated in sequence. And each request takes about 1-3 seconds. It means if you have 5 symbols, to get the next technical analysis, it will take 5-15 seconds. If you have large set of symbols to monitor, it may take more time to get the next technical analysis.
+
 ## Order Limit
 
 The bot can limit the buy open orders and maximum open trades. 
