@@ -57,7 +57,7 @@ It will only validate TradingView technical analysis such as:
 - When TradingView data is valid
 - When TradingView recommendation is `Strong buy` or `Buy` if allowed
 
-
+Note that the TradingView technical analysis will be updated in sequence. And each request takes about 1-3 seconds. It means if you have 5 symbols, to get the next technical analysis, it will take 5-15 seconds. If you have a large set of symbols to monitor, it may take more time to get the next technical analysis.
 
 
 
