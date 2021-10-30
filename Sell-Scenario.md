@@ -64,4 +64,3 @@ You should know:
 - If the auto-trigger buy action is enabled, then the bot will attempt to place a buy order. 
 - The market sell will be considered as `Stop Loss` in the close trades. 
 
-Note that the TradingView technical analysis will be updated in sequence. And each request takes about 1-3 seconds. It means if you have 5 symbols, to get the next technical analysis, it will take 5-15 seconds. If you have a large set of symbols to monitor, it may take more time to get the next technical analysis.
