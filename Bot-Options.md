@@ -66,8 +66,6 @@ There are configurations in the global settings.
 - Use data only updated within: You can set to ignore the old data if passed the configured minutes.
 - If data passed allowed updated: You can set to ignore the old data or do not trigger the buy if passed the configured minutes in `Use data only updated within`.
 
-Note that the TradingView technical analysis will be updated in sequence. And each request takes about 1-3 seconds. It means if you have 5 symbols, to get the next technical analysis, it will take 5-15 seconds. If you have a large set of symbols to monitor, it may take more time to get the next technical analysis.
-
 ## Logs
 
 The bot is storing the last 30 minutes logs in MongoDB.
