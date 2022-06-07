@@ -32,6 +32,7 @@ There are configurations in the global setting.
   - Re-schedule when the current price is over ATH restriction: The bot will reschedule the auto-trigger buy action until the current price is under the ATH restriction price.
   - Re-schedule when the action is disabled: The bot will reschedule the auto-trigger by action if the symbol is disabled.
 - TradingView
+  - Override interval: Override TradingView interval while attempting auto-trigger buy. If set, then the bot will monitor TradingView as the configured interval when auto-trigger buy is active until the buy order is executed. 
   - Allow auto-buy trigger when the recommendation is Strong buy: When TradingView recommendation is not Strong buy, the bot will reschedule the auto-trigger buy action.
   - Allow auto-buy trigger when the recommendation is Buy: When TradingView recommendation is not Buy, the bot will reschedule the auto-trigger buy action.
 
