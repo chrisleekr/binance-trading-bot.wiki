@@ -40,23 +40,17 @@ Or use the frontend to adjust configurations after launching the application.
    docker-compose -f docker-compose.server.yml up -d
    ```
 
-   or if using Raspberry Pi 32bit. Must build again for Raspberry Pi.
-
-   ```bash
-   git pull
-   docker build . --build-arg NODE_ENV=production --target production-stage -t chrisleekr/binance-trading-bot:latest
-   docker-compose -f docker-compose.rpi.yml up -d
-   ```
+   Note that if using Raspberry Pi 32bit, you can still use pull to use the build images. Do not need to re-build in Raspberry Pi.
 
 4. Open browser `http://0.0.0.0:8080` to see the frontend
 
-   - When launching the application, it will notify public URL to the Slack.
+   - When launching the application, it will notify the public URL to Slack.
 
 ### Install via Stackfile
 
-1. In [Portainer](https://www.portainer.io/) create new Stack
+1. In [Portainer](https://www.portainer.io/) create a new Stack
 
-2. Copy content of `docker-stack.yml` or upload the file
+2. Copy the content of `docker-stack.yml` or upload the file
 
 3. Set environment keys for `binance-bot` in the `docker-stack.yml`
 
