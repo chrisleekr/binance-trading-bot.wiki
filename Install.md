@@ -40,7 +40,13 @@ Or use the frontend to adjust configurations after launching the application.
    docker-compose -f docker-compose.server.yml up -d
    ```
 
-   Note that if using Raspberry Pi 32bit, you can still use pull to use the build images. Do not need to re-build in Raspberry Pi.
+   or if using Raspberry Pi 32bit, you can still use pull to use the build images. Do not need to re-build in Raspberry Pi.
+
+   ```bash
+   git pull
+   docker-compose -f docker-compose.rpi.yml pull
+   docker-compose -f docker-compose.rpi.yml up -d
+   ```
 
 4. Open browser `http://0.0.0.0:8080` to see the frontend
 
