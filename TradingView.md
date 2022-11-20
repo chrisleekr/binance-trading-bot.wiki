@@ -1,6 +1,6 @@
 # What is TradingView?
 
-TradingView is a service that provides technical analysis based on various indicators such as oscillators and moving averages.
+TradingView is a service that provides technical analysis based on various indicators, such as oscillators and moving averages.
 
 The bot is integrated with TradingView summary recommendations to control the buy/sell actions.
 
@@ -14,14 +14,14 @@ To configure the TradingView, follow the below steps:
 2. In the TradingView section, change the default TradingView interval or add a new TradingView interval.
 3. Check/Uncheck the conditions for buying or selling. 
 
-Once you save the setting, the bot will start retrieving TradingView recommendations for intervals.
+Once you save the setting, the bot will retrieve TradingView recommendations for intervals.
 
 ![image](https://user-images.githubusercontent.com/5715919/202897723-76de98aa-fec0-4ed3-ba4d-085c1b47e69d.png)
 
-- 1 is showing the first TradingView interval and conditions.
-- 2 is showing the second TradingView interval and conditions.
+- 1 shows the first TradingView interval and conditions.
+- 2 shows the second TradingView interval and conditions.
 - 3 is the button to add additional TradingView interval.
-- 4 is the option to use the data only if it's retrieved within the configuration minutes.
+- 4 is the option to use the data only if retrieved within the configuration minutes.
 - 5 is the option to let the bot act to ignore or not buy if the data is old.
 
 # Scenario per configurations
