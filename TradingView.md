@@ -10,7 +10,7 @@ The bot uses [https://github.com/brian-the-dev/python-tradingview-ta](https://gi
 
 To configure the TradingView, follow the below steps:
 
-1. Open global/symbol setting
+1. Open global/symbol setting.
 2. In the TradingView section, change the default TradingView interval or add a new TradingView interval.
 3. Check/Uncheck the conditions for buying or selling. 
 
