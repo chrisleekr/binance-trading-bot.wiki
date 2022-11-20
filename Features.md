@@ -96,11 +96,8 @@ Lock after: Set the minutes to allow authentication. Once the time passes the co
 
 The bot is integrated with TradingView Technical Analysis to be able to buy/sell based on the recommendation.
 
-To know how it works, here are a detailed explanation based on the options.
+To know how it works, here is a detailed explanation based on the options.
 
-- [[Bot options - Auto-trigger buy|Bot-Options#auto-trigger-buy]]
-- [[Bot options - TradingView|Bot-Options#tradingview]]
-- [[Buy scenario with TradingView|Buy-Scenario#tradingview]]
-- [[Sell scenario with TradingView|Sell-Scenario#tradingview]]
+- [[TradingView|TradingView]]
 
 
